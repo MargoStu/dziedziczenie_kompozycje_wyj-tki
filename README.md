@@ -103,7 +103,7 @@ def main():
 
     writer = get_handler(output_file)
     writer.write(data)
-    print(f"\n✅ Dane zapisano do pliku: {output_file}")
+    print(f"\nDane zapisano do pliku: {output_file}")
 
 ####################################
 dane do pliku in.json:
